@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Course Certificate</title>
+  <style>
+    html,body{
+      margin:0;
+      padding:0;
+      width:100%;
+      height:100%;
+      background:#ffffff;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+    .offset {
+      transform: translateY(-30%); /* move button up about 15% of viewport height */
+    }
+
+    /* Larger, longer button with Times New Roman font */
+    .btn{
+      background-color:#3070bf;
+      color:#ffffff;
+      font-family: "Times New Roman", Times, serif;
+      font-size:16px; /* slightly larger text */
+      font-weight:400;
+      line-height:1.5;
+      padding:5px 30px; /* increased horizontal padding for more length */
+      border:1px solid transparent;
+      border-radius:8px;
+      text-align:center;
+      white-space:nowrap;
+      cursor:pointer;
+      user-select:none;
+      display:inline-block;
+      transition:background-color .15s ease-in-out,box-shadow .15s ease-in-out;
+      box-shadow:0 2px 4px rgba(0,0,0,0.2);
+    }
+
+    .btn:hover {
+      background-color:#255b9c;
+    }
+  </style>
+</head>
+<body>
+<div class="offset">
+<button class="btn" onclick="window.open('sakshii.pdf','_blank')">Course Certificate</button>
+</div>
+</body>
+</html>
